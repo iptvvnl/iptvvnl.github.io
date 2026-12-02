@@ -1,0 +1,23 @@
+title: "IPTVV.NL — IPTV-wegwijzer voor Nederland en België"
+author: IPTVV.NL
+email: ""
+description: >-
+  100 complete Nederlandse conceptartikelen. Historische sorteerdata 2015–2021;
+  nieuwe teksten uit 2026.
+url: ""
+baseurl: ""
+lang: nl
+timezone: Europe/Amsterdam
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+header_pages:
+  - about.md
+
+# GitHub Pages-safe defaults
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title:output_ext
